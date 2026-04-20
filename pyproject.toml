@@ -1,0 +1,9 @@
+[project]
+name = "digital-twin-health-ai"
+version = "0.1.0"
+description = "Reasoning engine for a human body digital twin simulator"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
